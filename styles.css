@@ -127,6 +127,30 @@ a:hover {
   border-color: var(--color-accent) !important;
 }
 
+.register-button-2 {
+  position: relative;
+  display: inline-block;
+  padding: 14px 30px;
+  background-color: var(--color-primary) !important; /* azul oscuro */
+  color: white !important;
+  font-weight: 600;
+  font-size: 1.1rem;
+  text-decoration: none;
+  border: 2px solid var(--color-primary);
+  border-radius: 8px;
+  z-index: 2;
+  transition: transform 0.2s ease, box-shadow 0.2s ease,
+              background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.register-button-2:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2) !important;
+  background-color: var(--color-accent) !important; /* naranja */
+  border-color: var(--color-accent) !important;
+  color: white !important;
+}
+
 /* Logoak */ 
 
 .logo-row {
@@ -189,10 +213,18 @@ table tbody tr:hover {
 /* Keynotes page cards */
 
 .speakers-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 70px;
-  margin-top: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0px 70px; 
+  margin-top: 0px;
+}
+
+.speaker-card {
+  width: 300px;
+  text-align: center;
+  transition: transform 0.2s ease;
+  padding: 20px 15px 30px 15px;
 }
 
 
@@ -246,8 +278,9 @@ table tbody tr:hover {
 }
 
 .speaker-title {
-  font-size: 0.95rem;
+  font-size: 1rem;
   color: var(--color-primary);
+  font-weight: 550;
 }
 
 /* Keynotes */
@@ -530,6 +563,15 @@ color: #6b7280;
   object-fit: cover;
   border-radius: 50%;
   box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+  border: 3px solid transparent;        /* ← añadir */
+  transition: transform 0.25s ease,
+              border-color 0.25s ease;  /* ← añadir */
+}
+
+.short-course-image:hover {
+  transform: scale(1.04);               /* ← añadir todo este bloque */
+  border-color: #FAB95B;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.16);
 }
 
 .short-course-label {
@@ -582,3 +624,95 @@ color: #6b7280;
   }
 }
 
+
+/* Main - Deadline cards */
+
+
+.kd-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 20px 0 40px 0;
+}
+.kd-row { display: grid; gap: 12px; }
+.kd-row-2 { grid-template-columns: repeat(2, 1fr); }
+.kd-row-4 { grid-template-columns: repeat(4, 1fr); }
+.kd-row-3 { grid-template-columns: repeat(3, 1fr); }
+
+.kd-section-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 4px 0 0 0;
+}
+.kd-section-label::after {
+  content: "";
+  flex: 1;
+  height: 2px;
+  background: linear-gradient(to right, var(--color-accent), transparent);
+}
+
+.date-icon { color: #FAB95B !important; }
+
+@media (max-width: 768px) {
+  .kd-row-4 { grid-template-columns: repeat(2, 1fr); }
+  .kd-row-3 { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 480px) {
+  .kd-row-2, .kd-row-3, .kd-row-4 { grid-template-columns: 1fr; }
+}
+
+/*Timeline Call for Papers*/
+
+.tl-v {
+  position: relative;
+  padding-left: 44px;
+  margin: 10px 0 32px 0;
+}
+.tl-v::before {
+  content: "";
+  position: absolute;
+  left: 10px; top: 6px; bottom: 6px;
+  width: 3px;
+  background: linear-gradient(to bottom, var(--color-accent), var(--color-primary));
+  border-radius: 2px;
+}
+.tl-v-item {
+  position: relative;
+  margin-bottom: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.tl-v-item:last-child { margin-bottom: 0; }
+.tl-v-icon {
+  position: absolute;
+  left: -38px; top: 0;
+  width: 24px; height: 24px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tl-v-icon i {
+  font-size: 1rem;
+  color: #FAB95B;
+}
+.tl-v-date {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--color-text);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.tl-v-event {
+  font-size: 0.95rem;
+  color: var(--color-secondary);
+  font-weight: 500;
+}

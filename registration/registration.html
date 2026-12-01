@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -39,10 +42,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-8c38fd85d21bfe44b50360969156fb14.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-6191c8c4c757b97205a8995aa6c30869.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -195,61 +198,129 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<table class="table-striped table-hover caption-top table">
+<!-- | Description | Early Bird (until 30 April) | Standard (until 16 July) | -->
+<!-- |:---|:---:|:---:| -->
+<!-- | Full Fee (Non-Student) | €510 | €680 | -->
+<!-- | Student Fee with reduced SMS membership | €295 | €395 | -->
+<!-- | Short Course (Sunday) | €120 | €120 | -->
+<!-- | | | | -->
+<!-- | Excursion 1: Guggenheim + 1 hour guide | €25 | €25 | -->
+<!-- | Excursion 2: Boat trip along the river + guide (2 hours) | €40 | €40 | -->
+<!-- | Excursion 3: San Juan de Gaztelugatxe + txakoli museum | €60 | €60 | -->
+<!-- | Conference Dinner ([palaciosanjoseren.com](https://www.palaciosanjoseren.com)) | €95 | €95 | -->
+<!-- : {.striped .hover} -->
+<table class="table table-striped table-hover">
 <thead>
-<tr class="header">
-<th style="text-align: left;">Description</th>
-<th style="text-align: center;">Early Bird (until 30 April)</th>
-<th style="text-align: center;">Standard (until 16 July)</th>
+<tr>
+<th style="width:50%">
+Description
+</th>
+<th style="width:25%; text-align:center">
+Early Bird<br>(until 30 April)
+</th>
+<th style="width:25%; text-align:center">
+Standard<br>(until 16 July)
+</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
-<td style="text-align: left;">Full Fee (Non-Student)</td>
-<td style="text-align: center;">€510</td>
-<td style="text-align: center;">€680</td>
+<tr>
+<td>
+Full Fee (Non-Student)
+</td>
+<td style="text-align:center">
+€510
+</td>
+<td style="text-align:center">
+€680
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: left;">Student Fee with reduced SMS membership</td>
-<td style="text-align: center;">€295</td>
-<td style="text-align: center;">€395</td>
+<tr>
+<td>
+Student Fee with reduced SMS membership
+</td>
+<td style="text-align:center">
+€295
+</td>
+<td style="text-align:center">
+€395
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left;">Short Course (Sunday)</td>
-<td style="text-align: center;">€120</td>
-<td style="text-align: center;">€120</td>
+<tr>
+<td>
+Short Course (Sunday)
+</td>
+<td style="text-align:center">
+€120
+</td>
+<td style="text-align:center">
+€120
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: left;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
+<!-- <tr style="background-color: #234C6A !important; pointer-events: none;"> -->
+<!--   <td colspan="3" style="padding: 4px; border: none;"></td> -->
+<!-- </tr> -->
+<tr style="pointer-events: none;">
+<td colspan="3" style="padding: 10px; border: none;">
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left;">Excursion 1: Guggenheim + 1 hour guide</td>
-<td style="text-align: center;">€25</td>
-<td style="text-align: center;">€25</td>
+<tr>
+<td>
+Excursion 1: Guggenheim + 1 hour guide
+</td>
+<td style="text-align:center">
+€25
+</td>
+<td style="text-align:center">
+€25
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: left;">Excursion 2: Boat trip along the river + guide (2 hours)</td>
-<td style="text-align: center;">€40</td>
-<td style="text-align: center;">€40</td>
+<tr>
+<td>
+Excursion 2: Boat trip along the river + guide (2 hours)
+</td>
+<td style="text-align:center">
+€40
+</td>
+<td style="text-align:center">
+€40
+</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left;">Excursion 3: San Juan de Gaztelugatxe + txakoli museum</td>
-<td style="text-align: center;">€60</td>
-<td style="text-align: center;">€60</td>
+<tr>
+<td>
+Excursion 3: San Juan de Gaztelugatxe + txakoli museum
+</td>
+<td style="text-align:center">
+€60
+</td>
+<td style="text-align:center">
+€60
+</td>
 </tr>
-<tr class="even">
-<td style="text-align: left;">Conference Dinner (<a href="https://www.palaciosanjoseren.com">palaciosanjoseren.com</a>)</td>
-<td style="text-align: center;">€95</td>
-<td style="text-align: center;">€95</td>
+<tr>
+<td>
+Conference Dinner (<a href="https://www.palaciosanjoseren.com">palaciosanjoseren.com</a>)
+</td>
+<td style="text-align:center">
+€95
+</td>
+<td style="text-align:center">
+€95
+</td>
 </tr>
 </tbody>
 </table>
 <p>Pricing is summarised in the above table. Note that the main registration fee includes lunches and teas/coffees each day from Monday July 19th to Friday July 23rd inclusive, the Welcome Reception on Monday July 19th (which includes dinner and drinks) and the Poster Session on Tuesday July 20th (which includes <em>pintxos</em> and drinks). The conference fee also includes membership to the Statistical Modeling Society (SMS), which further includes a subscription to the Statistical Modelling Journal (SMJ) for non-students as part of the “Full Fee (Non-Student)” rate.</p>
 <p>The Short Course (on Sunday July 18th), Excursions (on Wednesday July 21st), and Conference Dinner (on Thursday July 22nd) are separate components outside of the main registration fee with associated costs added on when these items are selected in the registration form. The Short Course fee includes a light lunch and two coffee breaks. The Conference Dinner fee includes return bus transfer from the restaurant back to Bilbao. For further details about excursions visit the <a href="https://iwsm2027.com/program/social.html">Social Program</a>.</p>
-<p>More information about the registration will be provided soon.</p>
-<!-- **To complete your registration, please follow the instructions provided in the link below: ESTEKA.** -->
+<!-- More information about the registration will be provided soon. -->
+<p><strong>To complete your registration, please follow the instructions provided in the link below:</strong></p>
+<div style="text-align: center;">
+<p><a href="https://www.uik.eus/en/activity/41st-international-workshop-statistical-modelling" class="register-button-2">Registration</a></p>
+</div>
+<!-- <a href="https://www.uik.eus/en/activity/41st-international-workshop-statistical-modelling" -->
+<!-- class="register-button-2"> -->
+<!-- Registration -->
+<!-- </a> -->
 
 
 
